@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация — КоффеХаб</title>
+    <!-- Подключаем шрифт Seymour One -->
+    <link href="https://fonts.googleapis.com/css2?family=Seymour+One&display=swap" rel="stylesheet">
+    <!-- Иконки -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Наши стили -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="register-page">
+    
+    <!-- Контейнер для регистрации -->
+    <div class="register-container">
+        
+        <!-- Левая часть с информацией -->
+         
+        <div class="register-hero">
+            <div class="back-to-home">
+    <div class="container">
+        <a href="index.html" class="back-link">
+            <i class="fas fa-arrow-left"></i> Вернуться на главную
+        </a>
+    </div>
+</div>
+            <div class="register-hero-content">
+                
+
+                <h2>Присоединяйтесь к КоффеХаб</h2>
+                <p>Откройте для себя мир премиального кофе и станьте частью нашего сообщества ценителей.</p>
+                
+                <ul class="benefits-list">
+                    <li><i class="fas fa-check-circle"></i> Персональные скидки до 20%</li>
+                    <li><i class="fas fa-shipping-fast"></i> Бесплатная доставка от 3000₽</li>
+                    <li><i class="fas fa-gift"></i> Бонусы за каждую покупку</li>
+                    <li><i class="fas fa-history"></i> История всех заказов</li>
+                    <li><i class="fas fa-star"></i> Эксклюзивные предложения</li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- Правая часть с формой -->
+        <div class="register-form-container">
+            <div class="form-header">
+                <h1>Создание учётной записи</h1>
+                <p>Зарегистрируйтесь для доступа к полному каталогу и персональным скидкам</p>
+            </div>
+            
+            <form id="registerForm" class="register-form">
+                <div class="form-group">
+                    <label for="firstName">Имя *</label>
+                    <input type="text" id="firstName" name="firstName" required 
+                           placeholder="Введите ваше имя">
+                    <div class="error-message" id="firstNameError"></div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="lastName">Фамилия *</label>
+                    <input type="text" id="lastName" name="lastName" required 
+                           placeholder="Введите вашу фамилию">
+                    <div class="error-message" id="lastNameError"></div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Электронная почта *</label>
+                    <input type="email" id="email" name="email" required 
+                           placeholder="example@mail.ru">
+                    <div class="error-message" id="emailError"></div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">Пароль *</label>
+                    <input type="password" id="password" name="password" required 
+                           placeholder="Не менее 6 символов">
+                    <div class="error-message" id="passwordError"></div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="confirmPassword">Подтверждение пароля *</label>
+                    <input type="password" id="confirmPassword" name="confirmPassword" required 
+                           placeholder="Повторите пароль">
+                    <div class="error-message" id="confirmPasswordError"></div>
+                </div>
+                
+                <div class="checkbox-group">
+                    <input type="checkbox" id="agreeTerms" name="agreeTerms" required>
+                    <label for="agreeTerms">
+                        Я согласен с <a href="#">обработкой персональных данных</a> 
+                        и принимаю <a href="#">условия пользовательского соглашения</a> *
+                    </label>
+                    <div class="error-message" id="agreeTermsError"></div>
+                </div>
+                
+                <button type="submit" class="btn btn-register">
+                    <i class="fas fa-user-plus"></i> Зарегистрироваться
+                </button>
+                
+                <div class="form-footer">
+                    <p>Уже есть аккаунт? <a href="login.html">Войдите в систему</a></p>
+                </div>
+            </form>
+        </div>
+    </div>
+
+  
+
+    <script src="main.js"></script>
+</body>
+</html>

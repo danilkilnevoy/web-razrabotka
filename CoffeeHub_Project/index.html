@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>КофеХаб — Специализированный кофе и аксессуары</title>
+    <!-- Шрифты -->
+    <link href="https://fonts.googleapis.com/css2?family=Seymour+One&display=swap" rel="stylesheet">
+    <!-- Иконки -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Наши стили -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Временные фоны для изображений пока не загружены */
+        .category-image, .product-image {
+            background: linear-gradient(45deg, #A68B6B, #C67C4E);
+            height: 200px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+        }
+        
+        .hero {
+            background: linear-gradient(rgba(58, 44, 27, 0.9), rgba(58, 44, 27, 0.8)), 
+                        linear-gradient(45deg, #3A2C1B, #2C2416);
+        }
+    </style>
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <div class="header-inner">
+                <a href="/index.html" class="logo">
+                    <h1>КоффеХаб</h1>
+                </a>
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li><a href="/index.html" class="active">Главная</a></li>
+                        <li><a href="#catalog">Каталог</a></li>
+                        <li><a href="#about">О нас</a></li>
+                        <li><a href="#delivery">Доставка</a></li>
+                        <li><a href="#blog">Блог</a></li>
+                    </ul>
+                </nav>
+                <div class="header-buttons">
+                    <a href="/register.html" class="btn btn-outline">Регистрация</a>
+                    <a href="#login" class="btn btn-primary">Войти</a>
+                    <a href="#cart" class="cart-btn">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                </div>
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Главный баннер -->
+   <!-- Главный баннер с видео-фоном -->
+<section class="hero">
+    <!-- Видео как фон -->
+    <div class="video-background">
+        <video autoplay muted loop playsinline class="video-bg">
+            <source src="videos/videocoffe.mp4" type="video/mp4">
+            <source src="videos/coffee-bg.webm" type="video/webm">
+            Твой браузер не поддерживает видео.
+        </video>
+        <!-- Затемнение видео для лучшей читаемости текста -->
+        <div class="video-overlay"></div>
+    </div>
+    
+    <div class="container">
+        <div class="hero-content">
+            <h2 class="hero-title">Специализированный кофе с доставкой</h2>
+            <p class="hero-text">
+                Отборные зерна с лучших плантаций мира, свежая обжарка и аксессуары 
+                для идеального заваривания. Дата обжарки на каждой упаковке.
+            </p>
+            <div class="hero-buttons">
+                <a href="#catalog" class="btn btn-primary btn-large">Смотреть каталог</a>
+                <a href="register.html" class="btn btn-primary btn-large">Зарегистрироваться для скидок</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Популярные категории -->
+    <section class="categories" id="catalog">
+        <div class="container">
+            <h2 class="section-title">Популярные категории</h2>
+            <div class="categories-grid">
+                <!-- Категория 1 -->
+                <div class="category-card">
+                    <div class="category-image">
+                        
+                        <img src="images/1769774613.6139-peru-jose-rivera-beans-full.jpg" alt="аксессуары для заваривания" class="category-image">
+                    </div>
+                    <div class="category-info">
+                        <h3>Свежеобжаренный кофе</h3>
+                        <p>Зерна с указанием даты обжарки, страны происхождения и вкусового профиля.</p>
+                        <a href="#" class="btn btn-small">Выбрать →</a>
+                    </div>
+                </div>
+                
+                <!-- Категория 2 -->
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="images/orig.jpg" alt="аксессуары для заваривания" class="category-image">
+                    </div>
+                    <div class="category-info">
+                        <h3>Аксессуары для заваривания</h3>
+                        <p>Кофемолки, турки, френч-прессы и другие инструменты для профессионалов и любителей.</p>
+                        <a href="#" class="btn btn-small">Выбрать →</a>
+                    </div>
+                </div>
+                
+                <!-- Категория 3 -->
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="images/6228741709.jpg" alt="аксессуары для заваривания" class="category-image">
+                    </div>
+                    <div class="category-info">
+                        <h3>Подарочные наборы</h3>
+                        <p>Готовые наборы кофе и аксессуаров — идеальный подарок для ценителей.</p>
+                        <a href="#" class="btn btn-small">Выбрать →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Хиты продаж -->
+    <section class="products">
+        <div class="container">
+            <h2 class="section-title">Хиты продаж</h2>
+            <div class="products-grid">
+                <!-- Товар 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/1767110847.567-ethiopia-irgacheff-250-full.jpg" alt="" class="category-image">
+                    </div>
+                    <div class="product-info">
+                        <h3>Эфиопия Йоргачеф</h3>
+                        <p class="product-desc">Сладкий кофе с нотами тёмных ягод, цитрусов и молочного шоколада</p>
+                        <p class="product-price">850 ₽ / 250г</p>
+                        <button class="btn btn-primary add-to-cart">В корзину</button>
+                    </div>
+                </div>
+                
+                <!-- Товар 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/1769160747.2217-colombia-decaf-250-1-full.jpg" alt="" class="category-image">
+                    </div>
+                    <div class="product-info">
+                        <h3>Колумбия Декаф</h3>
+                        <p class="product-desc">Кофе без кофеина с нотами чернослива, красного яблока и тёмного шоколада</p>
+                        <p class="product-price">750 ₽ / 250г</p>
+                        <button class="btn btn-primary add-to-cart">В корзину</button>
+                    </div>
+                </div>
+                
+                <!-- Товар 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/1769167187.81-guatemala-santiago_250_front-full.jpg" alt="" class="category-image">
+                    </div>
+                    <div class="product-info">
+                        <h3>Гватемала Сантьяго</h3>
+                        <p class="product-desc">Сладкий кофе с нотами апельсина, сухофруктов и молочного шоколада</p>
+                        <p class="product-price">900 ₽ / 250г</p>
+                        <button class="btn btn-primary add-to-cart">В корзину</button>
+                    </div>
+                </div>
+                
+                <!-- Товар 4 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/1769171235.0802-timemore-chestnut-s3-esp-full.jpg" alt="" class="category-image">
+                    </div>
+                    <div class="product-info">
+                        <h3>Ручная кофемолка</h3>
+                        <p class="product-desc">Керамические жернова, регулировка помола</p>
+                        <p class="product-price">3 200 ₽</p>
+                        <button class="btn btn-primary add-to-cart">В корзину</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Почему мы -->
+    <section class="features" id="about">
+        <div class="container">
+            <h2 class="section-title">Почему выбирают КоффеХаб?</h2>
+            <div class="features-grid">
+                <div class="feature">
+                    <i class="fas fa-calendar-alt"></i>
+                    <h3>Свежая обжарка</h3>
+                    <p>Дата обжарки на каждой упаковке, всегда свежий кофе</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-truck"></i>
+                    <h3>Быстрая доставка</h3>
+                    <p>Бесплатная доставка от 3000 ₽, доставляем за 1-2 дня</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>Экспертиза</h3>
+                    <p>Консультации от профессиональных бариста</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-leaf"></i>
+                    <h3>Экологично</h3>
+                    <p>Биоразлагаемая упаковка и ответственный подход</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>КоффеХаб</h3>
+                    <p>Специализированный кофе и аксессуары с 2025 года.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Навигация</h4>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="#catalog">Каталог</a></li>
+                        <li><a href="#about">О нас</a></li>
+                        <li><a href="#delivery">Доставка</a></li>
+                        <li><a href="#blog">Блог</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Контакты</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> г. Новосибирск, ул. Авиационная, 10</p>
+                    <p><i class="fas fa-envelope"></i> coffeehub@mail.ru</p>
+                    <p><i class="fas fa-phone"></i> +7 (383) 123-45-67</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 CoffeeHub. Все права защищены. </p>
+                
+            </div>
+        </div>
+    </footer>
+
+    <!-- Скрипты -->
+    <script src="/main.js"></script>
+</body>
+</html>

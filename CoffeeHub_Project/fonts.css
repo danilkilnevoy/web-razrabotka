@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Seymour+One&display=swap');
+
+/* Дополнительные настройки шрифтов */
+body {
+    font-family: 'Oi', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6, 
+.logo, 
+.hero-title, 
+.section-title, 
+.form-title,
+.card-title {
+    font-family: 'Oi', serif;
+}
